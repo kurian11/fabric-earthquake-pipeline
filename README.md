@@ -6,7 +6,7 @@ An end-to-end data engineering project on Microsoft Fabric. It pulls earthquake 
 
 ![Worldwide Earthquake Events report in Power BI](images/dashboard.png)
 
-> Learning project, built by following a guided Microsoft Fabric tutorial. Earthquake data comes from the public [USGS Earthquake API](https://earthquake.usgs.gov/fdsnws/event/1/).
+> Earthquake data comes from the public [USGS Earthquake API](https://earthquake.usgs.gov/fdsnws/event/1/).
 
 ## The problem
 
